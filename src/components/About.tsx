@@ -9,11 +9,7 @@ const About = () => {
         </h2>
          <br/>
         <div className="mb-12">
-          <div className="inline-flex items-center gap-3 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full px-6 py-3 mb-8">
-            <Target className="h-6 w-6 text-primary" />
-            <span className="text-lg font-medium text-foreground">Conoce nuestra ciudad</span>
-          </div>
-          
+        
           <p className="text-2xl font-light text-foreground leading-relaxed mb-8">
             Una app que premia por visitar puntos de interés en la ciudad
           </p>

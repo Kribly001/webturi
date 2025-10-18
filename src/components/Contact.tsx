@@ -68,7 +68,7 @@ const Contact = () => {
                   <Youtube className="h-5 w-5" />
                 </Button>
                 <Button variant="outline" size="icon" className="hover:bg-blue-500 hover:text-white hover:border-blue-500 transition-bounce">
-                  <Mail className="h-5 w-5" />
+                  <i className="fi fi-brands-tik-tok"></i>
                 </Button>
               </div>
             </div>

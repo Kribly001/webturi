@@ -1,30 +1,30 @@
-import { Footprints, Gift, MapPin, Trophy } from "lucide-react";
+import { Footprints, Gift, MapPin, Heart } from "lucide-react";
 import appMockup from "@/assets/app-mockup.jpg";
 
 const HowItWorks = () => {
   const steps = [
     {
       icon: Footprints,
-      title: "Caminá",
-      description: "Cada paso cuenta para acumular puntos",
+      title: "Camina",
+      description: "Cada paso cuenta para acumular puntos.",
       color: "from-primary to-primary-glow"
     },
     {
       icon: MapPin,
       title: "Explorá",
-      description: "Visitá puntos de interés en Mendoza",
+      description: "Visitá puntos de interés en Mendoza.",
       color: "from-accent to-secondary"
     },
     {
       icon: Gift,
-      title: "Ganá",
-      description: "Recibí bonificaciones por tus recorridos",
+      title: "Gana",
+      description: "Recibí bonificaciones por tus recorridos.",
       color: "from-secondary to-primary"
     },
     {
-      icon: Trophy,
+      icon: Heart,
       title: "Disfrutá",
-      description: "Canjeá tus recompensas en comercios locales",
+      description: "Canjeá tus recompensas en comercios locales.",
       color: "from-primary-glow to-accent"
     }
   ];
@@ -38,7 +38,7 @@ const HowItWorks = () => {
           </h2>
           <br />
           <div className="text-2xl font-medium text-gradient mb-8">
-            Ganás bonificaciones por cada paso recorrido
+            Ganás bonificaciones por lugares recorridos.
           </div>
         </div>
 

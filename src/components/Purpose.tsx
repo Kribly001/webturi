@@ -1,4 +1,4 @@
-import { Users, Heart, ShoppingBag, Compass } from "lucide-react";
+import { Users, MountainSnow, ShoppingBag, Compass } from "lucide-react";
 
 const Purpose = () => {
   const purposes = [
@@ -8,7 +8,7 @@ const Purpose = () => {
       description: "Incentivar a personas del interior y exterior a explorar Mendoza"
     },
     {
-      icon: Heart,
+      icon: MountainSnow,
       title: "Cultura e historia",
       description: "Conocer y valorar la rica cultura e historia mendocina"
     },
